@@ -2,6 +2,9 @@
 
 A web-based currency converter built using HTML, CSS, and JavaScript. It fetches exchange rates from an external API and allows users to convert amounts between supported currencies.
 
+##Live demo
+https://mayureshmahale.github.io/Currency_Converter/
+
 ## Features
 
 - Supports 24 currency codes.
